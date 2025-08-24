@@ -1,0 +1,265 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #e0f7fa, #fce4ec);
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+/* NAVBAR */
+nav {
+  background: linear-gradient(90deg, #6a11cb, #2575fc);
+  padding: 15px 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: white;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.nav-left h1 {
+  margin: 0;
+  font-size: 22px;
+  letter-spacing: 1px;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.nav-right a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  padding: 6px 12px;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.nav-right a:hover {
+  background: rgba(255,255,255,0.2);
+}
+
+/* SEARCH BAR */
+
+.search-form input {
+  border: none;
+  outline: none;
+  padding: 10px;
+  font-size: 14px;
+  border-radius: 20px;
+  width: 150px;
+  transition: width 0.3s ease;
+}
+
+.search-form input:focus {
+  width: 220px;
+}
+
+.search-form button {
+  background: none;
+  border: none;
+  font-size: 16px;
+  color: #2575fc;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.search-form button:hover {
+  color: #6a11cb;
+}
+
+/* CONTAINER */
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: 30px auto;
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+  animation: fadeIn 0.6s ease-in-out;
+}
+
+.container h2 {
+  margin-top: 0;
+  color: #2575fc;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* TABLE */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+th, td {
+  text-align: center;
+  padding: 14px;
+  border-bottom: 1px solid #eee;
+}
+
+th {
+  background: #2575fc;
+  color: white;
+  font-weight: 600;
+}
+
+tr:nth-child(even) {
+  background: #f9f9f9;
+}
+
+tr:hover {
+  background: #f1f7ff;
+  transition: 0.3s;
+}
+
+/* BUTTONS */
+.btn {
+  padding: 8px 14px;
+  border-radius: 6px;
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+  margin: 0 3px;
+  display: inline-block;
+  transition: 0.3s;
+}
+
+.btn.edit {
+  background: #4caf50;
+}
+
+.btn.edit:hover {
+  background: #388e3c;
+}
+
+.btn.delete {
+  background: #f44336;
+}
+
+.btn.delete:hover {
+  background: #c62828;
+}
+
+.btn-add {
+  background: #2575fc;
+  padding: 12px 18px;
+  display: inline-block;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  font-weight: 600;
+  color: white;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn-add:hover {
+  background: #6a11cb;
+}
+
+/* EMPTY STATE */
+.empty {
+  text-align: center;
+  font-size: 16px;
+  padding: 25px;
+  color: #888;
+}
+
+/* ANIMATION */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 15px;
+  background: linear-gradient(90deg, #6a11cb, #2575fc);
+  color: white;
+  font-size: 14px;
+  margin-top: 30px;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+}
+
+footer p {
+  margin: 0;
+}
+
+
+/* ============================= */
+/* RESPONSIVE DESIGN */
+/* ============================= */
+
+/* Tablets (<= 992px) */
+@media (max-width: 992px) { 
+  nav {
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+  }
+
+  .nav-right {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+  }
+
+  .container {
+    width: 95%;
+    padding: 20px;
+  }
+}
+
+/* Mobile (<= 600px) */
+@media (max-width: 600px) {
+  .nav-left h1 {
+    font-size: 18px;
+  }
+
+  .nav-right a {
+    font-size: 14px;
+    padding: 5px 10px;
+  }
+
+  .search-form input {
+    width: 100px;
+    font-size: 12px;
+  }
+
+  .search-form input:focus {
+    width: 160px;
+  }
+
+  table, th, td {
+    font-size: 12px;
+    padding: 8px;
+  }
+
+  .btn {
+    font-size: 12px;
+    padding: 6px 10px;
+  }
+
+  .btn-add {
+    font-size: 14px;
+    padding: 10px 14px;
+  }
+
+  .container {
+    padding: 15px;
+  }
+}
